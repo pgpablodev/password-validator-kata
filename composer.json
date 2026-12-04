@@ -1,0 +1,26 @@
+{
+    "name": "pablo/password-validator",
+    "require-dev": {
+        "phpunit/phpunit": "^11.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Pablo\\PasswordValidator\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Pablo\\PasswordValidator\\Tests\\": "tests/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Pablo",
+            "email": "povarg.pablo@gmail.com"
+        }
+    ],
+    "require": {},
+    "scripts": {
+        "test": "phpunit"
+    }
+}
